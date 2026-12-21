@@ -1,0 +1,22 @@
+# Never commit local build output, logs, toolchains, vendor SDKs or secrets.
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.mtd
+*.bin
+*.wic
+*.wic.*
+*.tar
+*.tar.gz
+*.zip
+openbmc/
+build/
+downloads/
+sstate/
+images/
+toolchains/
+sdk/
+home/
+vscode/
